@@ -1,1 +1,11 @@
 # Mallard Duck Movement
+
+Explore GPS tracking records of mallards from the [PPBDS misc.tutorials
+dataset](https://github.com/PPBDS/misc.tutorials/blob/main/inst/tutorials/ducks/data/mallards.csv).
+Many recorded locations cluster around Lake Constance, in Central Europe where
+Germany, Switzerland, and Austria meet. Other fixes extend north and east,
+with the widest range appearing in spring and summer; autumn and winter
+locations are concentrated near the lake.
+
+See the **[Map](map.qmd)** for the locations and the **[Seasons](seasons.qmd)**
+page for monthly and seasonal patterns in the tracking data.
